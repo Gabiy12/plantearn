@@ -1,0 +1,57 @@
+.admin-portal .modal:has(.admin) {
+  width: min(1150px, 100%);
+  max-height: 94dvh;
+}
+.admin fieldset, .management-content { min-width: 0; margin: 0; }
+.management-nav, .catalog-tools, .catalog-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.management-nav {
+  overflow-x: auto;
+  padding-bottom: 12px;
+  margin-bottom: 12px;
+}
+.management-nav button {
+  background: #e7ecde;
+  color: #304c39;
+  padding: 11px 14px;
+  border-radius: 9px;
+  white-space: nowrap;
+  font-size: 13px;
+  text-align: left;
+}
+.management-nav button[aria-pressed=true] { background: #315d42; color: white; }
+.catalog-head { justify-content: space-between; flex-wrap: wrap; margin-bottom: 14px; }
+.catalog-tools { flex-wrap: wrap; }
+.catalog-tools input { flex: 2 1 170px; }
+.catalog-tools select { flex: 1 1 105px; min-width: 0; }
+.catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill,minmax(min(145px,100%),1fr));
+  gap: 12px;
+}
+.catalog-grid button {
+  display: grid;
+  justify-items: start;
+  align-content: start;
+  gap: 5px;
+  background: #fffef8;
+  border: 1px solid #d9dfcb;
+  padding: 12px;
+  border-radius: 14px;
+  overflow-wrap: anywhere;
+  text-align: left;
+  color: #25402b;
+  font-size: 14px;
+}
+.catalog-grid button:hover { border-color: #477d54; background: #f0f5e6; }
+.catalog-grid img { width: 100%; height: 78px; object-fit: contain; }
+.catalog-grid small { color: #597054; }
+.admin fieldset > label, .admin fieldset > form { max-width: 580px; }
+@media (min-width: 820px) {
+  .admin-portal .admin { display:grid; grid-template-columns: 200px minmax(0,1fr); gap: 26px; }
+  .admin-portal .management-nav { display:grid; align-self:start; position:sticky; top:0; }
+  .admin-portal .management-content { max-height: 68dvh; overflow:auto; padding: 3px 10px 15px 3px; }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "PlantEarn · Willow Creek Farm",
+  "short_name": "PlantEarn",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#31583d",
+  "background_color": "#f7f7ef",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    {
+      "src": "/leaf.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "emulators": {
+    "firestore": { "host": "127.0.0.1", "port": 8087 },
+    "auth": { "port": 9097 },
+    "ui": { "enabled": false }
+  },
+  "functions": {
+    "source": "functions"
+  },
+  "firestore": {
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  },
+  "storage": {
+    "rules": "storage.rules"
+  },
+  "hosting": {
+    "public": "dist",
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
